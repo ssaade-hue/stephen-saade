@@ -7,7 +7,7 @@
    - `id`: unique, lowercase URL-friendly value (used at `project.html?id=your-id`)
    - `title`, `category`, `date`, `role`, and `tools`
    - `summary`, `description`, and `learning`
-   - `cover`: `src` and meaningful `alt` text for the card and project hero; optional `position` sets the image crop (for example, `"center bottom"`)
+   - `cover`: `src` and meaningful `alt` text for the card and project hero; optional `position` sets the image crop and `fit: "contain"` shows the full image without cropping
    - `gallery`: zero or more images with `src`, `alt`, and `caption`
    - `liveUrl`: optional URL for a hosted project demo; featured projects show a direct link on the home page.
    - `embed`: use `null` for none, or `{ "type": "pdf", "title": "…", "src": "assets/files/your-file.pdf" }` to embed a PDF, or `{ "type": "map", "title": "…", "src": "assets/maps/your-map.html" }` to embed a map page. PDF projects also get a direct link from their featured home-page card.

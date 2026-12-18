@@ -54,7 +54,7 @@
     "summary": "A team study of a proposed Granite Falls child care facility, combining site and zoning analysis, market research, alternative site plans, and ownership options.",
     "description": "For a Spring 2026 University of Washington planning studio, our team studied the feasibility of a child care facility on a City-owned parcel in Granite Falls. The presentation brings together regional and site context, zoning and program requirements, compliant and variance site plans, land and child care market research, ownership options, and proposed next steps. It recommends a public-private partnership with a local operator as a potential path forward.",
     "learning": "The study showed how a viable facility concept has to connect land-use and licensing requirements with operating capacity, parking, local market conditions, and a workable ownership structure.",
-    "cover": { "src": "assets/images/granite-falls-child-care-cover.jpg", "alt": "Cover of a University of Washington Spring 2026 feasibility study for a proposed child care facility in Granite Falls" },
+    "cover": { "src": "assets/images/granite-falls-child-care-cover.jpg", "alt": "Cover of a University of Washington Spring 2026 feasibility study for a proposed child care facility in Granite Falls", "fit": "contain" },
     "gallery": [],
     "embed": { "type": "pdf", "title": "Spring 2026 studio presentation — contact slide removed for privacy", "linkText": "studio presentation", "src": "assets/files/granite-falls-child-care-feasibility.pdf" }
   },

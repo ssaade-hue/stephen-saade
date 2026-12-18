@@ -20,7 +20,7 @@ function projectCard(project, index, featuredOnly) {
     : "";
   return `<article class="project-card" data-category="${escapeHtml(project.category)}">
     <a class="project-card-link" href="${rootPath}/project.html?id=${encodeURIComponent(project.id)}" aria-label="View project: ${escapeHtml(project.title)}">
-      <div class="project-card-image"><img src="${localAsset(image.src)}" alt="${escapeHtml(image.alt)}" style="--cover-position: ${escapeHtml(image.position || "center")}" loading="${index > 1 ? "lazy" : "eager"}"></div>
+      <div class="project-card-image${image.fit === "contain" ? " project-card-image-contain" : ""}"><img src="${localAsset(image.src)}" alt="${escapeHtml(image.alt)}" style="--cover-position: ${escapeHtml(image.position || "center")}; --cover-fit: ${escapeHtml(image.fit || "cover")}" loading="${index > 1 ? "lazy" : "eager"}"></div>
       <div class="project-card-meta"><span>${escapeHtml(project.category)}</span>${date}</div>
       <h3>${escapeHtml(project.title)}<span class="project-card-arrow" aria-hidden="true">↗</span></h3>
       <p class="project-card-description">${escapeHtml(project.summary)}</p>
