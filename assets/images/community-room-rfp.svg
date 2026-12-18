@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative community room RFP graphic</title>
+  <desc id="desc">A conceptual floor-plan inspired illustration for the community room request for proposals, not a project drawing.</desc>
+  <rect width="1200" height="860" fill="#d9d1c3"/>
+  <rect x="76" y="70" width="1048" height="720" fill="#f4f1ea"/>
+  <path d="M625 130v580M690 130v580M755 130v580M820 130v580M885 130v580M950 130v580M1015 130v580M1080 130v580M625 190h455M625 255h455M625 320h455M625 385h455M625 450h455M625 515h455M625 580h455M625 645h455" stroke="#c9c2b5" stroke-width="2"/>
+  <path d="M660 165h385v450H660z" fill="none" stroke="#20231f" stroke-width="5"/>
+  <path d="M775 165v98M930 165v98M660 380h94M660 520h94M1045 355h-85M1045 500h-85" fill="none" stroke="#a4472d" stroke-width="8"/>
+  <ellipse cx="850" cy="390" rx="88" ry="48" fill="#d2cabc"/>
+  <g fill="#20231f" font-family="Arial,sans-serif">
+    <text x="132" y="152" font-size="17" letter-spacing="4">DENNY SUBSTATION / COMMUNITY ROOM</text>
+    <text x="132" y="357" font-family="Georgia,serif" font-size="65">A public room,</text>
+    <text x="132" y="432" font-family="Georgia,serif" font-size="65" font-style="italic" fill="#a4472d">a public process.</text>
+    <text x="134" y="511" font-size="17" letter-spacing="2">REQUEST FOR PROPOSALS / COORDINATION</text>
+    <text x="132" y="720" font-size="14" letter-spacing="3">ILLUSTRATIVE · NOT PROJECT DRAWINGS</text>
+  </g>
+</svg>

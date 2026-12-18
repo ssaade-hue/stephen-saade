@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Generalized property research workflow</title>
+  <desc id="desc">An abstract, non-geographic diagram showing property records, spatial analysis, and planning context brought together. It contains no facility locations or site-level data.</desc>
+  <rect width="1200" height="860" fill="#e9e4da"/>
+  <path d="M76 132H1124M76 723H1124" stroke="#c9c2b5" stroke-width="2"/>
+  <g fill="#625f57" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">
+    <text x="78" y="94">SEATTLE CITY LIGHT / PROPERTY RESEARCH</text>
+    <text x="78" y="790" font-size="13">GENERALIZED PROJECT VISUAL · NO SITE LOCATIONS SHOWN</text>
+  </g>
+  <g fill="#20231f" font-family="Georgia,serif">
+    <text x="78" y="230" font-size="58">One inventory,</text>
+    <text x="78" y="293" font-size="58" font-style="italic" fill="#a4472d">many useful views.</text>
+  </g>
+  <g fill="#f4f1ea" stroke="#c9c2b5" stroke-width="2">
+    <rect x="78" y="390" width="236" height="172"/>
+    <rect x="362" y="390" width="236" height="172"/>
+    <rect x="646" y="390" width="236" height="172"/>
+    <rect x="930" y="390" width="192" height="172"/>
+  </g>
+  <g fill="none" stroke="#a4472d" stroke-width="3">
+    <path d="M314 476h48M598 476h48M882 476h48"/>
+    <path d="m349 466 13 10-13 10M633 466l13 10-13 10M917 466l13 10-13 10"/>
+  </g>
+  <g fill="#20231f" font-family="Arial,sans-serif">
+    <text x="102" y="432" font-size="14" letter-spacing="2">01 / RECORDS</text>
+    <text x="102" y="482" font-size="23">Property</text>
+    <text x="102" y="512" font-size="23">information</text>
+    <text x="386" y="432" font-size="14" letter-spacing="2">02 / SPATIAL</text>
+    <text x="386" y="482" font-size="23">GIS</text>
+    <text x="386" y="512" font-size="23">organization</text>
+    <text x="670" y="432" font-size="14" letter-spacing="2">03 / CONTEXT</text>
+    <text x="670" y="482" font-size="23">Use, value</text>
+    <text x="670" y="512" font-size="23">and conditions</text>
+    <text x="954" y="432" font-size="14" letter-spacing="2">04 / PURPOSE</text>
+    <text x="954" y="482" font-size="23">Planning</text>
+    <text x="954" y="512" font-size="23">research</text>
+  </g>
+</svg>

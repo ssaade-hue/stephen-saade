@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative municipal infrastructure planning diagram</title>
+  <desc id="desc">A conceptual diagram of connected public infrastructure and feasibility questions, not a map of Granite Falls.</desc>
+  <rect width="1200" height="860" fill="#e9e4da"/>
+  <path d="M95 220h1010M95 430h1010M95 640h1010M270 115v630M600 115v630M930 115v630" stroke="#f4f1ea" stroke-width="34"/>
+  <path d="M120 646C248 620 309 491 444 456s208 69 319-70 202-156 333-193" fill="none" stroke="#a4472d" stroke-width="9"/>
+  <g fill="#c9c2b5" stroke="#f4f1ea" stroke-width="7">
+    <path d="M150 260h205v115H150zM430 515h150v90H430zM745 254h170v120H745zM855 520h190v100H855z"/>
+  </g>
+  <g fill="#20231f" font-family="Arial,sans-serif">
+    <text x="82" y="82" font-size="18" letter-spacing="4">CITY OF GRANITE FALLS / INTERNSHIP</text>
+    <text x="82" y="790" font-family="Georgia,serif" font-size="58">Feasibility before</text>
+    <text x="82" y="848" font-family="Georgia,serif" font-size="58" font-style="italic" fill="#a4472d">investment.</text>
+    <text x="824" y="82" font-size="15" letter-spacing="3">ILLUSTRATIVE · NOT A CITY MAP</text>
+  </g>
+  <g fill="#a4472d"><circle cx="444" cy="456" r="16"/><circle cx="763" cy="386" r="16"/><circle cx="1096" cy="193" r="16"/></g>
+</svg>
