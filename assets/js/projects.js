@@ -16,7 +16,7 @@ function projectCard(project, index, featuredOnly) {
   const image = project.cover;
   const date = project.date ? `<span>${escapeHtml(project.date)}</span>` : "";
   const liveLink = featuredOnly && project.liveUrl
-    ? `<a class="text-link project-document-link" href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer">Open live dashboard <span aria-hidden="true">↗</span></a>`
+    ? `<a class="text-link project-document-link" href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer">Open live map <span aria-hidden="true">↗</span></a>`
     : "";
   return `<article class="project-card" data-category="${escapeHtml(project.category)}">
     <a class="project-card-link" href="${rootPath}/project.html?id=${encodeURIComponent(project.id)}" aria-label="View project: ${escapeHtml(project.title)}">
@@ -46,7 +46,7 @@ function renderFilters(projects) {
   const filterList = document.querySelector("[data-filter-list]");
   if (!filterList) return;
   const categories = [...new Set(projects.map((project) => project.category))];
-  filterList.innerHTML = ["All work", ...categories].map((category, index) => {
+  filterList.innerHTML = ["All projects", ...categories].map((category, index) => {
     const value = index === 0 ? "all" : category;
     return `<button type="button" class="filter-button${index === 0 ? " is-active" : ""}" data-filter="${escapeHtml(value)}" aria-pressed="${index === 0}">${escapeHtml(category)}</button>`;
   }).join("");
@@ -79,8 +79,8 @@ function renderDetail(projects) {
   const id = new URLSearchParams(window.location.search).get("id");
   const project = projects.find((item) => item.id === id);
   if (!project) {
-    container.innerHTML = `<a class="back-link" href="${rootPath}/projects/index.html">← All work</a>
-      <header class="detail-heading"><p class="eyebrow">Project not found</p><h1>This project<br>is <em>not here.</em></h1>
+    container.innerHTML = `<a class="back-link" href="${rootPath}/projects/index.html">← All projects</a>
+      <header class="detail-heading"><p class="eyebrow">Project not found</p><h1>Project not found</h1>
       <p class="detail-deck">It may have moved, or the link may be incomplete.</p></header>`;
     document.title = "Project not found — Stephen Saade";
     return;
@@ -91,7 +91,7 @@ function renderDetail(projects) {
   ).join("");
   const tools = project.tools.map(escapeHtml).join(" · ");
   const liveLink = project.liveUrl ? `<section class="project-embed" aria-labelledby="live-heading">
-      <h2 id="live-heading">Live dashboard</h2>
+      <h2 id="live-heading">Live map</h2>
       <p><a class="text-link" href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer">Open the interactive map <span aria-hidden="true">↗</span></a></p>
     </section>` : "";
   const embed = project.embed ? `<section class="project-embed" aria-labelledby="embed-heading">
@@ -100,23 +100,22 @@ function renderDetail(projects) {
       ${project.embed.type === "pdf" ? `<p class="pdf-fallback">PDF not displaying? <a href="${localAsset(project.embed.src)}">Open the document directly</a>.</p>` : ""}
     </section>` : "";
 
-  container.innerHTML = `<a class="back-link" href="${rootPath}/projects/index.html">← All work</a>
+  container.innerHTML = `<a class="back-link" href="${rootPath}/projects/index.html">← All projects</a>
     <header class="detail-heading"><p class="eyebrow">${escapeHtml(project.category)}${project.date ? ` / ${escapeHtml(project.date)}` : ""}</p>
       <h1>${escapeHtml(project.title)}</h1><p class="detail-deck">${escapeHtml(project.summary)}</p></header>
-    <img class="detail-hero" src="${localAsset(project.cover.src)}" alt="${escapeHtml(project.cover.alt)}" style="--cover-position: ${escapeHtml(project.cover.position || "center")}">
+    <img class="detail-hero" src="${localAsset(project.cover.src)}" alt="${escapeHtml(project.cover.alt)}" style="--cover-position: ${escapeHtml(project.cover.position || "center")}; --cover-fit: ${escapeHtml(project.cover.fit || "cover")}">
     <section class="detail-facts" aria-label="Project details">
       <div class="detail-fact"><p class="eyebrow">Role</p><p>${escapeHtml(project.role)}</p></div>
       ${project.date ? `<div class="detail-fact"><p class="eyebrow">Date</p><p>${escapeHtml(project.date)}</p></div>` : ""}
       <div class="detail-fact"><p class="eyebrow">Tools</p><p>${tools}</p></div>
       <div class="detail-fact"><p class="eyebrow">Type</p><p>${escapeHtml(project.category)}</p></div>
     </section>
-    <section class="detail-copy"><h2>The brief</h2><p>${escapeHtml(project.description)}</p></section>
+    <section class="detail-copy"><h2>Project overview</h2><p>${escapeHtml(project.description)}</p></section>
     ${gallery ? `<section class="gallery" aria-label="Project image gallery">${gallery}</section>` : ""}
     ${liveLink}
     ${embed}
-    <section class="detail-learning"><h2>What I learned</h2><p>${escapeHtml(project.learning)}</p></section>
-    <div class="detail-end"><a class="text-link" href="${rootPath}/projects/index.html">Back to all work <span aria-hidden="true">↗</span></a>
-      <a class="text-link" href="${rootPath}/contact.html">Start a conversation <span aria-hidden="true">↗</span></a></div>`;
+    <div class="detail-end"><a class="text-link" href="${rootPath}/projects/index.html">Back to all projects <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="${rootPath}/contact.html">Contact me <span aria-hidden="true">↗</span></a></div>`;
   document.title = `${project.title} — Stephen Saade`;
 }
 

@@ -6,7 +6,7 @@
 2. Open `data/projects.json` and add a new object to the array. Copy an existing object and replace its fields:
    - `id`: unique, lowercase URL-friendly value (used at `project.html?id=your-id`)
    - `title`, `category`, `date`, `role`, and `tools`
-   - `summary`, `description`, and `learning`
+   - `summary` and `description`
    - `cover`: `src` and meaningful `alt` text for the card and project hero; optional `position` sets the image crop and `fit: "contain"` shows the full image without cropping
    - `gallery`: zero or more images with `src`, `alt`, and `caption`
    - `liveUrl`: optional URL for a hosted project demo; featured projects show a direct link on the home page.
