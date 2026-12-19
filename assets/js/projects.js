@@ -14,14 +14,14 @@ function escapeHtml(value = "") {
 
 function projectCard(project, index, featuredOnly) {
   const image = project.cover;
-  const date = project.date ? `<span>${escapeHtml(project.date)}</span>` : "";
+  const date = project.date ? `<div class="project-card-meta">${escapeHtml(project.date)}</div>` : "";
   const liveLink = featuredOnly && project.liveUrl
     ? `<a class="text-link project-document-link" href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer">Open live map <span aria-hidden="true">↗</span></a>`
     : "";
-  return `<article class="project-card" data-category="${escapeHtml(project.category)}">
+  return `<article class="project-card">
     <a class="project-card-link" href="${rootPath}/project.html?id=${encodeURIComponent(project.id)}" aria-label="View project: ${escapeHtml(project.title)}">
       <div class="project-card-image${image.fit === "contain" ? " project-card-image-contain" : ""}"><img src="${localAsset(image.src)}" alt="${escapeHtml(image.alt)}" style="--cover-position: ${escapeHtml(image.position || "center")}; --cover-fit: ${escapeHtml(image.fit || "cover")}" loading="${index > 1 ? "lazy" : "eager"}"></div>
-      <div class="project-card-meta"><span>${escapeHtml(project.category)}</span>${date}</div>
+      ${date}
       <h3>${escapeHtml(project.title)}<span class="project-card-arrow" aria-hidden="true">↗</span></h3>
       <p class="project-card-description">${escapeHtml(project.summary)}</p>
     </a>
@@ -40,37 +40,6 @@ function renderCards(projects) {
     const cards = container.querySelectorAll(".project-card");
     if (cards.length > 0) cards[0].querySelector(".project-card-image img").loading = "eager";
   }
-}
-
-function renderFilters(projects) {
-  const filterList = document.querySelector("[data-filter-list]");
-  if (!filterList) return;
-  const categories = [...new Set(projects.map((project) => project.category))];
-  filterList.innerHTML = ["All projects", ...categories].map((category, index) => {
-    const value = index === 0 ? "all" : category;
-    return `<button type="button" class="filter-button${index === 0 ? " is-active" : ""}" data-filter="${escapeHtml(value)}" aria-pressed="${index === 0}">${escapeHtml(category)}</button>`;
-  }).join("");
-
-  filterList.addEventListener("click", (event) => {
-    const button = event.target.closest("button[data-filter]");
-    if (!button) return;
-    filterList.querySelectorAll(".filter-button").forEach((filter) => {
-      const active = filter === button;
-      filter.classList.toggle("is-active", active);
-      filter.setAttribute("aria-pressed", String(active));
-    });
-    const selected = button.dataset.filter;
-    let visibleCount = 0;
-    document.querySelectorAll(".project-card").forEach((card) => {
-      const visible = selected === "all" || card.dataset.category === selected;
-      card.hidden = !visible;
-      if (visible) visibleCount += 1;
-    });
-    document.querySelector(".empty-filter")?.remove();
-    if (visibleCount === 0) {
-      document.querySelector(".project-grid")?.insertAdjacentHTML("beforeend", '<p class="empty-filter">No projects in this category yet.</p>');
-    }
-  });
 }
 
 function renderDetail(projects) {
@@ -101,14 +70,12 @@ function renderDetail(projects) {
     </section>` : "";
 
   container.innerHTML = `<a class="back-link" href="${rootPath}/projects/index.html">← All projects</a>
-    <header class="detail-heading"><p class="eyebrow">${escapeHtml(project.category)}${project.date ? ` / ${escapeHtml(project.date)}` : ""}</p>
-      <h1>${escapeHtml(project.title)}</h1><p class="detail-deck">${escapeHtml(project.summary)}</p></header>
+    <header class="detail-heading"><h1>${escapeHtml(project.title)}</h1><p class="detail-deck">${escapeHtml(project.summary)}</p></header>
     <img class="detail-hero" src="${localAsset(project.cover.src)}" alt="${escapeHtml(project.cover.alt)}" style="--cover-position: ${escapeHtml(project.cover.position || "center")}; --cover-fit: ${escapeHtml(project.cover.fit || "cover")}">
     <section class="detail-facts" aria-label="Project details">
       <div class="detail-fact"><p class="eyebrow">Role</p><p>${escapeHtml(project.role)}</p></div>
       ${project.date ? `<div class="detail-fact"><p class="eyebrow">Date</p><p>${escapeHtml(project.date)}</p></div>` : ""}
       <div class="detail-fact"><p class="eyebrow">Tools</p><p>${tools}</p></div>
-      <div class="detail-fact"><p class="eyebrow">Type</p><p>${escapeHtml(project.category)}</p></div>
     </section>
     <section class="detail-copy"><h2>Project overview</h2><p>${escapeHtml(project.description)}</p></section>
     ${gallery ? `<section class="gallery" aria-label="Project image gallery">${gallery}</section>` : ""}
@@ -126,7 +93,6 @@ async function loadProjects() {
     if (!response.ok) throw new Error(`Could not load projects (${response.status}).`);
     const projects = await response.json();
     renderCards(projects);
-    renderFilters(projects);
     renderDetail(projects);
   } catch (error) {
     console.error("Unable to load portfolio project data.", error);

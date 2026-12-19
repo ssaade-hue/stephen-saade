@@ -2,7 +2,6 @@
   {
     "id": "property-portfolio",
     "title": "Seattle City Light Property Portfolio Map",
-    "category": "GIS & property research",
     "date": "Jun 2026—Present",
     "featured": true,
     "role": "Real Estate Intern · Seattle City Light",
@@ -16,7 +15,6 @@
   {
     "id": "seattle-bus-dashboard",
     "title": "Seattle Metro Bus Stops Map",
-    "category": "Transit mapping",
     "featured": true,
     "role": "Creator",
     "tools": ["Leaflet", "OpenStreetMap", "Transit data visualization"],
@@ -29,7 +27,6 @@
   {
     "id": "puget-sound-metro-cartography",
     "title": "Puget Sound Topographic Map",
-    "category": "Cartography",
     "featured": true,
     "role": "Cartographer",
     "tools": ["Terrain visualization", "Contour mapping", "Cartographic design"],
@@ -42,7 +39,6 @@
   {
     "id": "seattle-sea-level-rise-map",
     "title": "Seattle Sea Level Rise Map (2100)",
-    "category": "Cartography",
     "featured": true,
     "role": "Cartographer",
     "tools": ["Sea-level rise visualization", "Inundation mapping", "Cartographic design"],
@@ -55,7 +51,6 @@
   {
     "id": "us-income-voting-map-2024",
     "title": "2024 U.S. County Income and Voting Map",
-    "category": "Cartography",
     "featured": true,
     "role": "Cartographer",
     "tools": ["Bivariate choropleth mapping", "Election data visualization", "Cartographic design"],
@@ -68,7 +63,6 @@
   {
     "id": "seattle-health-resources-map",
     "title": "Seattle Health and Community Resources Map",
-    "category": "Public health mapping",
     "featured": true,
     "role": "Creator",
     "tools": ["Mapbox GL JS", "Turf.js", "Census tract analysis"],
@@ -81,7 +75,6 @@
   {
     "id": "washington-covid-map",
     "title": "Washington COVID-19 Case Rates by County",
-    "category": "Health data visualization",
     "featured": true,
     "role": "Creator",
     "tools": ["MapLibre GL JS", "GeoJSON", "Choropleth mapping"],
@@ -94,7 +87,6 @@
   {
     "id": "granite-falls-infrastructure",
     "title": "Granite Falls Infrastructure Feasibility Studies",
-    "category": "Municipal planning",
     "date": "Sep 2025—Jun 2026",
     "featured": false,
     "role": "Intern · City of Granite Falls",
@@ -108,7 +100,6 @@
   {
     "id": "granite-falls-child-care-feasibility",
     "title": "Granite Falls Child Care Feasibility Study",
-    "category": "Studio planning",
     "date": "Spring 2026",
     "featured": true,
     "role": "Team member · University of Washington planning studio",
