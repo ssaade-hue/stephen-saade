@@ -85,19 +85,6 @@
     "liveUrl": "https://ssaade-hue.github.io/Geog328_Lab4/"
   },
   {
-    "id": "granite-falls-infrastructure",
-    "title": "Granite Falls Infrastructure Feasibility Studies",
-    "date": "Sep 2025—Jun 2026",
-    "featured": false,
-    "role": "Intern · City of Granite Falls",
-    "tools": ["Feasibility analysis", "Preliminary cost estimation", "Council presentations"],
-    "summary": "Feasibility studies for municipal infrastructure, with preliminary construction cost estimates and research findings presented to city leadership.",
-    "description": "As an Intern with the City of Granite Falls, I conducted feasibility studies for proposed municipal infrastructure projects, assessing technical, financial, and regulatory considerations. I also prepared preliminary cost estimates for future capital projects and presented research findings and recommendations to City Council.",
-    "cover": { "src": "assets/images/granite-falls-planning.svg", "alt": "Illustrative municipal infrastructure planning diagram, clearly labeled as a stand-in rather than project data" },
-    "gallery": [],
-    "embed": null
-  },
-  {
     "id": "granite-falls-child-care-feasibility",
     "title": "Granite Falls Child Care Feasibility Study",
     "date": "Spring 2026",
